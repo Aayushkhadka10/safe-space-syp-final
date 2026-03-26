@@ -1,0 +1,194 @@
+SafeSpace – Total Features List
+🧩 1. Core Functional Features
+1. Anonymous Queries
+
+Users can post mental health-related queries anonymously
+
+Counselor/Admin can review and respond
+
+2. Anonymous Venting Wall
+
+Users can post emotional thoughts anonymously
+
+Community/Counselors can view and respond
+
+3. Private Journals
+
+Users can write and store personal reflections privately
+
+Secure and confidential access
+
+4. Status Posts (Global / Private)
+
+Users can share emotional/mental status
+
+Public posts visible in global feed
+
+Private posts stored personally
+
+5. Counseling Sessions
+
+Users can book counseling sessions
+
+Sessions assigned based on counselor availability
+
+6. Session Appointment System
+
+Calendar-based booking system
+
+Session scheduling & management
+
+Automated reminders before appointments
+
+7. Basic Chat System
+
+In-app chat between user and counselor
+
+Used for follow-ups and guidance
+
+(Optional: Real-time via Django Channels + Redis)
+
+8. Wellness Resources
+
+Curated articles, videos, and guides
+
+Categorized by topics/tags
+
+Searchable and filterable
+
+9. Search & Filter System
+
+Search counselors/resources by topic
+
+Filter by specialization and category
+
+10. Feedback & Ratings
+
+Users can rate counselors after sessions
+
+Reviews stored for service improvement
+
+11. Payment System (Simulated)
+
+Session payment functionality
+
+Transaction confirmation
+
+12. Email Notifications
+
+Registration confirmation
+
+Session booking confirmation
+
+Payment confirmation
+
+Session reminders
+
+New message alerts
+
+Journal prompts
+
+13. Notification Alerts (In-App)
+
+Session reminders
+
+Counselor reply alerts
+
+System update notifications
+
+🛡 2. Safety & Moderation Features
+14. Real-Time Toxicity Detection
+
+Detect harmful or inappropriate content
+
+Prevent negative interactions
+
+15. Community Standards & Reporting System
+
+Report inappropriate posts/users
+
+Admin moderation tools
+
+16. Emergency Alerts & Safety Check-ins
+
+Emergency support access
+
+Safety resources integration
+
+17. Self-Assessment Tools
+
+Emotional wellbeing questionnaires
+
+Feedback and resilience tracking
+
+🗄 3. System & Backend Features
+18. CRUD Operations (Create, Read, Update, Delete)
+
+Supported for:
+
+Anonymous Queries
+
+Sessions
+
+Resources
+
+Feedback & Ratings
+
+Status Posts
+
+19. Role-Based Authentication & Authorization
+👤 User
+
+Book sessions
+
+Post status
+
+Access resources
+
+Chat with counselors
+
+🧑‍⚕️ Counselor
+
+Manage session logs
+
+Chat with users
+
+Respond to queries
+
+🛠 Admin
+
+Manage users
+
+Content moderation
+
+Manage resources
+
+Oversee platform activities
+
+20. Secure User Registration & Login
+
+Authentication system
+
+Privacy protection
+
+Role-based access
+
+📊 4. Admin & Counselor Dashboard
+21. Admin Dashboard
+
+Manage users
+
+Moderate content
+
+Manage resources
+
+Monitor sessions
+
+22. Counselor Dashboard
+
+View session bookings
+
+Access chat history
+
+Manage availability
+

@@ -1,0 +1,99 @@
+.mood-page {
+  min-height: 100vh;
+  background: #f8fafc;
+  padding-bottom: 60px;
+}
+
+.mood-loading { display: flex; justify-content: center; align-items: center; min-height: 60vh; }
+.mood-spinner { width: 40px; height: 40px; border: 3px solid #e2e8f0; border-top-color: #10b981; border-radius: 50%; animation: mood-spin 0.7s linear infinite; }
+@keyframes mood-spin { to { transform: rotate(360deg); } }
+
+.mood-toast { position: fixed; top: 24px; right: 24px; padding: 12px 24px; border-radius: 10px; font-size: 0.9rem; font-weight: 500; z-index: 1000; animation: mood-slideIn 0.3s ease; }
+.mood-toast--success { background: #ecfdf5; color: #065f46; border: 1px solid #a7f3d0; }
+.mood-toast--error { background: #fef2f2; color: #991b1b; border: 1px solid #fecaca; }
+@keyframes mood-slideIn { from { transform: translateX(100%); opacity: 0; } to { transform: translateX(0); opacity: 1; } }
+
+/* ── Header ── */
+.mood-header { background: #fff; border-bottom: 1px solid #e2e8f0; padding: 24px 40px 20px; }
+.mood-back { display: inline-flex; align-items: center; gap: 4px; background: none; border: none; color: #10b981; font-size: 0.9rem; font-weight: 500; cursor: pointer; padding: 0; margin-bottom: 12px; }
+.mood-back:hover { text-decoration: underline; }
+.mood-header__title-row { display: flex; align-items: center; gap: 10px; color: #1e293b; }
+.mood-header__title-row h1 { font-size: 1.75rem; margin: 0; }
+.mood-header__sub { color: #64748b; margin: 4px 0 0; font-size: 0.95rem; }
+
+.mood-content { max-width: 720px; margin: 0 auto; padding: 24px; }
+
+/* ── Tabs ── */
+.mood-tabs { display: flex; gap: 4px; background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 4px; margin-bottom: 24px; }
+.mood-tab { flex: 1; display: flex; align-items: center; justify-content: center; gap: 6px; padding: 10px; border: none; background: transparent; border-radius: 10px; font-size: 0.88rem; font-weight: 500; color: #64748b; cursor: pointer; transition: all 0.2s; }
+.mood-tab--active { background: #10b981; color: #fff; }
+
+/* ── Log Mood ── */
+.mood-log__card { background: #fff; border: 1px solid #e2e8f0; border-radius: 14px; padding: 32px; text-align: center; }
+.mood-log__card h2 { font-size: 1.3rem; color: #1e293b; margin: 0 0 24px; }
+
+.mood-selector { display: flex; justify-content: center; gap: 12px; margin-bottom: 24px; flex-wrap: wrap; }
+.mood-selector__btn { display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 16px 20px; border: 2px solid #e2e8f0; border-radius: 14px; background: #fff; cursor: pointer; transition: all 0.2s; }
+.mood-selector__btn:hover { border-color: #94a3b8; transform: translateY(-2px); }
+.mood-selector__btn--active { transform: translateY(-4px); box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
+.mood-selector__emoji { font-size: 2rem; }
+.mood-selector__label { font-size: 0.75rem; font-weight: 600; color: #475569; }
+
+.mood-log__notes { width: 100%; padding: 12px 16px; border: 1px solid #e2e8f0; border-radius: 10px; font-size: 0.95rem; resize: none; outline: none; font-family: inherit; margin-bottom: 16px; box-sizing: border-box; }
+.mood-log__notes:focus { border-color: #10b981; }
+
+.mood-btn { display: inline-flex; align-items: center; gap: 6px; padding: 12px 32px; border: none; border-radius: 10px; font-size: 0.95rem; font-weight: 600; cursor: pointer; transition: all 0.2s; }
+.mood-btn--primary { background: #10b981; color: #fff; }
+.mood-btn--primary:hover { background: #059669; }
+.mood-btn--primary:disabled { opacity: 0.6; cursor: not-allowed; }
+
+/* ── Summary ── */
+.mood-summary { display: flex; gap: 16px; margin-top: 24px; }
+.mood-summary__item { flex: 1; display: flex; align-items: center; gap: 12px; background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 16px 20px; }
+.mood-summary__item svg { color: #10b981; }
+.mood-summary__item > div { display: flex; flex-direction: column; }
+.mood-summary__val { font-size: 1.4rem; font-weight: 700; color: #1e293b; }
+.mood-summary__label { font-size: 0.78rem; color: #94a3b8; }
+
+/* ── History ── */
+.mood-empty { text-align: center; padding: 60px 20px; color: #94a3b8; }
+.mood-empty svg { margin-bottom: 16px; }
+.mood-empty h3 { color: #475569; font-size: 1.2rem; margin: 0 0 8px; }
+.mood-empty p { margin: 0; }
+
+.mood-history__list { display: flex; flex-direction: column; gap: 12px; }
+.mood-history__item { display: flex; align-items: flex-start; gap: 14px; background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 16px 20px; }
+.mood-history__emoji { font-size: 1.5rem; width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; border-radius: 12px; flex-shrink: 0; }
+.mood-history__info { flex: 1; }
+.mood-history__top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px; }
+.mood-history__mood { font-weight: 600; font-size: 0.95rem; }
+.mood-history__date { font-size: 0.8rem; color: #94a3b8; }
+.mood-history__notes { font-size: 0.88rem; color: #64748b; margin: 0; }
+
+/* ── Stats ── */
+.mood-stats { display: flex; flex-direction: column; gap: 20px; }
+.mood-stats__card { background: #fff; border: 1px solid #e2e8f0; border-radius: 14px; padding: 24px; }
+.mood-stats__card h3 { font-size: 1.1rem; color: #1e293b; margin: 0 0 20px; }
+.mood-stats__empty { color: #94a3b8; text-align: center; margin: 0; }
+
+.mood-chart { display: flex; flex-direction: column; gap: 12px; }
+.mood-chart__row { display: flex; align-items: center; gap: 12px; }
+.mood-chart__emoji { font-size: 1.3rem; width: 32px; text-align: center; }
+.mood-chart__bar-bg { flex: 1; height: 24px; background: #f1f5f9; border-radius: 12px; overflow: hidden; }
+.mood-chart__bar { height: 100%; border-radius: 12px; transition: width 0.5s ease; min-width: 4px; }
+.mood-chart__count { font-size: 0.85rem; font-weight: 600; color: #475569; width: 28px; text-align: right; }
+
+.mood-trend { display: flex; flex-wrap: wrap; gap: 16px; justify-content: center; }
+.mood-trend__point { display: flex; flex-direction: column; align-items: center; gap: 6px; }
+.mood-trend__dot { width: 12px; height: 12px; border-radius: 50%; }
+.mood-trend__emoji { font-size: 1.2rem; }
+.mood-trend__date { font-size: 0.7rem; color: #94a3b8; }
+
+@media (max-width: 640px) {
+  .mood-header { padding: 20px 20px 16px; }
+  .mood-content { padding: 20px 16px; }
+  .mood-log__card { padding: 20px; }
+  .mood-selector__btn { padding: 12px 14px; }
+  .mood-selector__emoji { font-size: 1.5rem; }
+  .mood-summary { flex-direction: column; }
+}

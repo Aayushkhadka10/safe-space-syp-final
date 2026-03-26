@@ -1,0 +1,3 @@
+﻿# SafeSpace Backend
+
+Run: cd development/backend then python manage.py runserver

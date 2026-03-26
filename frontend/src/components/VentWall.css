@@ -1,0 +1,656 @@
+/* ═══════════════════════════════════════════
+   Vent Wall Page Styles
+   Scoped under .page-ventwall
+   No gradients — flat, modern design
+   ═══════════════════════════════════════════ */
+
+/* ─── Root ─── */
+.page-ventwall {
+  min-height: 100vh;
+  background: #f8f9fc;
+  color: #1a1a2e;
+}
+
+.page-ventwall a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.page-ventwall button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.ventwall-container {
+  max-width: 48rem;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1.25rem;
+  padding-right: 1.25rem;
+}
+
+/* ═══════════════════════════════════════════
+   HEADER
+   ═══════════════════════════════════════════ */
+.ventwall-header {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.ventwall-header__inner {
+  display: flex;
+  align-items: center;
+  height: 3.5rem;
+  gap: 0.75rem;
+}
+
+.ventwall-header__back {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.5rem;
+  background: #fff;
+  color: #374151;
+  transition: all 0.15s;
+}
+
+.ventwall-header__back:hover {
+  background: #f3f4f6;
+  color: #111827;
+}
+
+.ventwall-header__back svg {
+  width: 1.125rem;
+  height: 1.125rem;
+}
+
+.ventwall-header__logo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.ventwall-header__logo-icon {
+  width: 1.75rem;
+  height: 1.75rem;
+  background: #7c3aed;
+  border-radius: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ventwall-header__logo-icon svg {
+  width: 0.875rem;
+  height: 0.875rem;
+  color: #fff;
+}
+
+.ventwall-header__logo-text {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #111827;
+}
+
+.ventwall-header__spacer {
+  flex: 1;
+}
+
+.ventwall-header__offline-badge {
+  font-size: 0.75rem;
+  font-weight: 500;
+  padding: 0.25rem 0.625rem;
+  background: #fef3c7;
+  color: #92400e;
+  border: 1px solid #fde68a;
+  border-radius: 9999px;
+}
+
+/* ═══════════════════════════════════════════
+   TITLE SECTION
+   ═══════════════════════════════════════════ */
+.ventwall-title-section {
+  padding: 2.5rem 0 1.5rem;
+  text-align: center;
+}
+
+.ventwall-title__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 3rem;
+  height: 3rem;
+  background: #ede9fe;
+  color: #7c3aed;
+  border-radius: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.ventwall-title__icon svg {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+.ventwall-title {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #111827;
+  letter-spacing: -0.02em;
+  margin-bottom: 0.5rem;
+}
+
+.ventwall-subtitle {
+  font-size: 0.9375rem;
+  color: #6b7280;
+  max-width: 30rem;
+  margin: 0 auto 1rem;
+  line-height: 1.6;
+}
+
+.ventwall-title__badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  padding: 0.375rem 0.875rem;
+  background: #f0fdf4;
+  color: #166534;
+  border: 1px solid #bbf7d0;
+  border-radius: 9999px;
+  font-size: 0.8125rem;
+  font-weight: 500;
+}
+
+.ventwall-title__badge svg {
+  width: 0.875rem;
+  height: 0.875rem;
+}
+
+/* ═══════════════════════════════════════════
+   MAIN LAYOUT
+   ═══════════════════════════════════════════ */
+.ventwall-main {
+  padding-bottom: 4rem;
+}
+
+.ventwall-layout {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+/* ═══════════════════════════════════════════
+   COMPOSE CARD
+   ═══════════════════════════════════════════ */
+.ventwall-compose {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 1rem;
+  padding: 1.5rem;
+}
+
+.ventwall-compose__header {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.ventwall-compose__header svg {
+  width: 1.25rem;
+  height: 1.25rem;
+  color: #7c3aed;
+}
+
+.ventwall-compose__title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #111827;
+}
+
+/* ─── Post Mode Toggle ─── */
+.ventwall-compose__mode {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.ventwall-compose__mode-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  flex: 1;
+  justify-content: center;
+  padding: 0.625rem 1rem;
+  border: 2px solid #e5e7eb;
+  border-radius: 0.625rem;
+  background: #fff;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #6b7280;
+  transition: all 0.15s;
+}
+
+.ventwall-compose__mode-btn svg {
+  width: 1rem;
+  height: 1rem;
+}
+
+.ventwall-compose__mode-btn:hover {
+  border-color: #d1d5db;
+  color: #374151;
+}
+
+.ventwall-compose__mode-btn--active {
+  border-color: #7c3aed;
+  background: #f5f3ff;
+  color: #7c3aed;
+}
+
+.ventwall-compose__mode-btn--active:hover {
+  border-color: #7c3aed;
+  color: #7c3aed;
+}
+
+/* ─── Login Hint ─── */
+.ventwall-compose__login-hint {
+  padding: 0.625rem 0.875rem;
+  background: #fffbeb;
+  border: 1px solid #fde68a;
+  border-radius: 0.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.ventwall-compose__login-hint p {
+  font-size: 0.8125rem;
+  color: #92400e;
+  margin: 0;
+  line-height: 1.5;
+}
+
+.ventwall-compose__login-hint a {
+  color: #7c3aed;
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+/* ─── Form ─── */
+.ventwall-compose__form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.ventwall-compose__textarea-wrap {
+  border: 1px solid #e5e7eb;
+  border-radius: 0.75rem;
+  overflow: hidden;
+  transition: border-color 0.15s;
+}
+
+.ventwall-compose__textarea-wrap:focus-within {
+  border-color: #7c3aed;
+  box-shadow: 0 0 0 3px rgba(124, 58, 237, 0.08);
+}
+
+.ventwall-compose__textarea-wrap--error {
+  border-color: #ef4444;
+}
+
+.ventwall-compose__textarea-wrap--error:focus-within {
+  border-color: #ef4444;
+  box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.08);
+}
+
+.ventwall-compose__textarea {
+  display: block;
+  width: 100%;
+  padding: 0.875rem 1rem;
+  border: none;
+  outline: none;
+  resize: none;
+  font-family: inherit;
+  font-size: 0.9375rem;
+  line-height: 1.6;
+  color: #111827;
+  background: transparent;
+}
+
+.ventwall-compose__textarea::placeholder {
+  color: #9ca3af;
+}
+
+.ventwall-compose__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.5rem 1rem;
+  background: #f9fafb;
+  border-top: 1px solid #f3f4f6;
+  gap: 0.75rem;
+}
+
+.ventwall-compose__footer-left {
+  display: flex;
+  flex-direction: column;
+  gap: 0.125rem;
+  min-width: 0;
+}
+
+.ventwall-compose__warning {
+  font-size: 0.8125rem;
+  color: #ef4444;
+  margin: 0;
+}
+
+.ventwall-compose__post-as {
+  font-size: 0.75rem;
+  color: #9ca3af;
+}
+
+.ventwall-compose__post-as strong {
+  color: #6b7280;
+}
+
+.ventwall-compose__char-count {
+  font-size: 0.75rem;
+  color: #9ca3af;
+  flex-shrink: 0;
+}
+
+.ventwall-compose__char-count--near {
+  color: #f59e0b;
+}
+
+.ventwall-compose__submit {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.5rem;
+  background: #7c3aed;
+  color: #fff;
+  border: none;
+  border-radius: 0.625rem;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  transition: background-color 0.15s;
+  align-self: flex-end;
+}
+
+.ventwall-compose__submit:hover:not(:disabled) {
+  background: #6d28d9;
+}
+
+.ventwall-compose__submit:disabled {
+  background: #d1d5db;
+  cursor: not-allowed;
+}
+
+.ventwall-compose__submit svg {
+  width: 1rem;
+  height: 1rem;
+}
+
+.ventwall-compose__btn-spinner {
+  animation: ventwall-spin 1s linear infinite;
+}
+
+/* ═══════════════════════════════════════════
+   FEED
+   ═══════════════════════════════════════════ */
+.ventwall-feed__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+}
+
+.ventwall-feed__title {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #111827;
+}
+
+.ventwall-feed__header-right {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+}
+
+.ventwall-feed__count {
+  font-size: 0.8125rem;
+  color: #9ca3af;
+  font-weight: 500;
+}
+
+.ventwall-feed__refresh {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.5rem;
+  background: #fff;
+  color: #6b7280;
+  transition: all 0.15s;
+}
+
+.ventwall-feed__refresh:hover {
+  background: #f3f4f6;
+  color: #374151;
+}
+
+.ventwall-feed__refresh svg {
+  width: 0.875rem;
+  height: 0.875rem;
+}
+
+/* Loading */
+.ventwall-feed__loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 3rem 0;
+  color: #7c3aed;
+}
+
+.ventwall-feed__loading p {
+  font-size: 0.875rem;
+  color: #6b7280;
+}
+
+.ventwall-feed__spinner {
+  animation: ventwall-spin 1s linear infinite;
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+@keyframes ventwall-spin {
+  to { transform: rotate(360deg); }
+}
+
+/* Empty */
+.ventwall-feed__empty {
+  text-align: center;
+  padding: 3rem 0;
+  color: #9ca3af;
+}
+
+.ventwall-feed__empty svg {
+  width: 2.5rem;
+  height: 2.5rem;
+  margin: 0 auto 0.75rem;
+}
+
+.ventwall-feed__empty p {
+  font-size: 0.9375rem;
+}
+
+/* Card list */
+.ventwall-feed__list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+/* ═══════════════════════════════════════════
+   VENT CARD
+   ═══════════════════════════════════════════ */
+.ventwall-card {
+  display: flex;
+  gap: 0.875rem;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 1rem;
+  padding: 1.25rem;
+  transition: box-shadow 0.15s, border-color 0.15s;
+}
+
+.ventwall-card:hover {
+  border-color: #d1d5db;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.ventwall-card__avatar {
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 50%;
+  background: #f3f4f6;
+  color: #9ca3af;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  flex-shrink: 0;
+  border: 2px solid #e5e7eb;
+}
+
+.ventwall-card__avatar--identified {
+  background: #ede9fe;
+  color: #7c3aed;
+  border-color: #c4b5fd;
+}
+
+.ventwall-card__body {
+  flex: 1;
+  min-width: 0;
+}
+
+.ventwall-card__meta {
+  display: flex;
+  align-items: center;
+  gap: 0.375rem;
+  margin-bottom: 0.375rem;
+  flex-wrap: wrap;
+}
+
+.ventwall-card__author {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #111827;
+}
+
+.ventwall-card__identified-badge {
+  font-size: 0.6875rem;
+  font-weight: 500;
+  padding: 0.125rem 0.4rem;
+  background: #ede9fe;
+  color: #7c3aed;
+  border-radius: 0.25rem;
+}
+
+.ventwall-card__dot {
+  color: #d1d5db;
+  font-size: 0.75rem;
+}
+
+.ventwall-card__time {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  font-size: 0.75rem;
+  color: #9ca3af;
+}
+
+.ventwall-card__time svg {
+  width: 0.75rem;
+  height: 0.75rem;
+}
+
+.ventwall-card__content {
+  font-size: 0.9375rem;
+  line-height: 1.65;
+  color: #374151;
+  margin-bottom: 0.75rem;
+  word-break: break-word;
+}
+
+/* Reactions */
+.ventwall-card__reactions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.ventwall-card__reaction-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.3rem 0.625rem;
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  color: #6b7280;
+  transition: all 0.15s;
+}
+
+.ventwall-card__reaction-btn:hover {
+  background: #ede9fe;
+  border-color: #c4b5fd;
+  color: #7c3aed;
+}
+
+.ventwall-card__reaction-btn svg {
+  width: 0.875rem;
+  height: 0.875rem;
+}
+
+/* ═══════════════════════════════════════════
+   RESPONSIVE
+   ═══════════════════════════════════════════ */
+@media (min-width: 640px) {
+  .ventwall-title {
+    font-size: 2rem;
+  }
+
+  .ventwall-compose {
+    padding: 1.75rem;
+  }
+
+  .ventwall-card {
+    padding: 1.5rem;
+  }
+}
+
+@media (min-width: 768px) {
+  .ventwall-title-section {
+    padding: 3rem 0 2rem;
+  }
+
+  .ventwall-title {
+    font-size: 2.25rem;
+  }
+
+  .ventwall-subtitle {
+    font-size: 1rem;
+  }
+}

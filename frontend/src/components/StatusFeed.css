@@ -1,0 +1,88 @@
+.status-page { min-height: 100vh; background: #f8fafc; padding-bottom: 60px; }
+
+.status-loading { display: flex; justify-content: center; padding: 40px; }
+.status-spinner { width: 40px; height: 40px; border: 3px solid #e2e8f0; border-top-color: #8b5cf6; border-radius: 50%; animation: st-spin 0.7s linear infinite; }
+@keyframes st-spin { to { transform: rotate(360deg); } }
+
+.status-toast { position: fixed; top: 24px; right: 24px; padding: 12px 24px; border-radius: 10px; font-size: 0.9rem; font-weight: 500; z-index: 1000; animation: st-slide 0.3s ease; }
+.status-toast--success { background: #ecfdf5; color: #065f46; border: 1px solid #a7f3d0; }
+.status-toast--error { background: #fef2f2; color: #991b1b; border: 1px solid #fecaca; }
+@keyframes st-slide { from { transform: translateX(100%); opacity: 0; } to { transform: translateX(0); opacity: 1; } }
+
+/* ── Header ── */
+.status-header { background: #fff; border-bottom: 1px solid #e2e8f0; padding: 24px 40px 20px; }
+.status-back { display: inline-flex; align-items: center; gap: 4px; background: none; border: none; color: #8b5cf6; font-size: 0.9rem; font-weight: 500; cursor: pointer; padding: 0; margin-bottom: 12px; }
+.status-back:hover { text-decoration: underline; }
+.status-header__title-row { display: flex; align-items: center; gap: 10px; color: #1e293b; }
+.status-header__title-row h1 { font-size: 1.75rem; margin: 0; }
+.status-header__sub { color: #64748b; margin: 4px 0 0; font-size: 0.95rem; }
+
+.status-content { max-width: 640px; margin: 0 auto; padding: 24px; }
+
+/* ── Compose ── */
+.status-compose { display: flex; gap: 14px; background: #fff; border: 1px solid #e2e8f0; border-radius: 14px; padding: 20px; margin-bottom: 20px; }
+
+.status-compose__avatar { width: 44px; height: 44px; border-radius: 50%; background: #8b5cf6; display: flex; align-items: center; justify-content: center; flex-shrink: 0; overflow: hidden; }
+.status-compose__avatar img { width: 100%; height: 100%; object-fit: cover; }
+.status-compose__avatar span { color: #fff; font-weight: 700; font-size: 1.1rem; }
+
+.status-compose__body { flex: 1; }
+.status-compose__body textarea { width: 100%; border: 1px solid #e2e8f0; border-radius: 10px; padding: 12px 14px; font-size: 0.95rem; resize: none; outline: none; font-family: inherit; box-sizing: border-box; }
+.status-compose__body textarea:focus { border-color: #8b5cf6; }
+
+.status-compose__options { display: flex; align-items: center; justify-content: space-between; margin-top: 12px; flex-wrap: wrap; gap: 10px; }
+
+.status-compose__moods { display: flex; gap: 6px; }
+.status-mood-btn { width: 34px; height: 34px; border-radius: 50%; border: 2px solid #e2e8f0; background: #fff; font-size: 1rem; cursor: pointer; transition: all 0.2s; display: flex; align-items: center; justify-content: center; }
+.status-mood-btn:hover { border-color: #8b5cf6; }
+.status-mood-btn--active { border-color: #8b5cf6; background: #f5f3ff; transform: scale(1.15); }
+
+.status-compose__actions { display: flex; gap: 8px; align-items: center; }
+
+.status-privacy-btn { display: inline-flex; align-items: center; gap: 4px; padding: 7px 14px; border: 1px solid #e2e8f0; border-radius: 8px; background: #fff; font-size: 0.8rem; font-weight: 500; color: #64748b; cursor: pointer; transition: all 0.2s; }
+.status-privacy-btn:hover { border-color: #8b5cf6; }
+.status-privacy-btn--private { background: #fef3c7; border-color: #f59e0b; color: #92400e; }
+
+.status-post-btn { display: inline-flex; align-items: center; gap: 6px; padding: 8px 20px; border: none; border-radius: 10px; background: #8b5cf6; color: #fff; font-size: 0.88rem; font-weight: 600; cursor: pointer; transition: all 0.2s; }
+.status-post-btn:hover { background: #7c3aed; }
+.status-post-btn:disabled { opacity: 0.6; cursor: not-allowed; }
+
+/* ── View Toggle ── */
+.status-view-toggle { display: flex; gap: 4px; background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 4px; margin-bottom: 20px; }
+.status-view-btn { flex: 1; display: flex; align-items: center; justify-content: center; gap: 6px; padding: 10px; border: none; background: transparent; border-radius: 10px; font-size: 0.88rem; font-weight: 500; color: #64748b; cursor: pointer; transition: all 0.2s; }
+.status-view-btn--active { background: #8b5cf6; color: #fff; }
+
+/* ── Empty ── */
+.status-empty { text-align: center; padding: 60px 20px; color: #94a3b8; }
+.status-empty svg { margin-bottom: 16px; }
+.status-empty h3 { color: #475569; font-size: 1.2rem; margin: 0 0 8px; }
+.status-empty p { margin: 0; }
+
+/* ── Feed / Cards ── */
+.status-feed { display: flex; flex-direction: column; gap: 16px; }
+
+.status-card { background: #fff; border: 1px solid #e2e8f0; border-radius: 14px; padding: 20px; transition: box-shadow 0.2s; }
+.status-card:hover { box-shadow: 0 2px 12px rgba(0,0,0,0.04); }
+
+.status-card__header { display: flex; align-items: center; gap: 12px; margin-bottom: 10px; }
+.status-card__avatar { width: 40px; height: 40px; border-radius: 50%; background: #e2e8f0; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.status-card__avatar span { font-weight: 700; color: #475569; font-size: 1rem; }
+.status-card__meta { flex: 1; display: flex; flex-direction: column; }
+.status-card__name { font-weight: 600; color: #1e293b; font-size: 0.95rem; }
+.status-card__time { font-size: 0.78rem; color: #94a3b8; }
+.status-card__private { display: inline-flex; align-items: center; gap: 4px; font-size: 0.72rem; font-weight: 600; color: #f59e0b; background: #fffbeb; padding: 3px 10px; border-radius: 12px; }
+
+.status-card__mood { font-size: 0.85rem; color: #8b5cf6; font-weight: 500; margin-bottom: 8px; }
+
+.status-card__content { font-size: 0.95rem; color: #334155; line-height: 1.6; margin: 0 0 12px; white-space: pre-wrap; }
+
+.status-card__footer { display: flex; align-items: center; gap: 16px; border-top: 1px solid #f1f5f9; padding-top: 12px; }
+.status-like-btn { display: inline-flex; align-items: center; gap: 6px; padding: 6px 14px; border: 1px solid #e2e8f0; border-radius: 20px; background: #fff; font-size: 0.85rem; color: #64748b; cursor: pointer; transition: all 0.2s; }
+.status-like-btn:hover { border-color: #ef4444; color: #ef4444; background: #fef2f2; }
+
+@media (max-width: 640px) {
+  .status-header { padding: 20px 20px 16px; }
+  .status-content { padding: 20px 16px; }
+  .status-compose { flex-direction: column; }
+  .status-compose__avatar { align-self: flex-start; }
+}

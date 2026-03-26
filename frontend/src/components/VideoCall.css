@@ -1,0 +1,117 @@
+.vc-overlay {
+  position: fixed; inset: 0; z-index: 9999;
+  background: rgba(0, 0, 0, 0.85);
+  display: flex; align-items: center; justify-content: center;
+  backdrop-filter: blur(8px);
+}
+.vc-overlay--fs { background: #000; }
+
+.vc-container {
+  position: relative; width: 100%; height: 100%;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+}
+
+/* ─── Remote Area ─── */
+.vc-remote {
+  flex: 1; display: flex; align-items: center; justify-content: center;
+  width: 100%; position: relative;
+}
+.vc-remote__video {
+  width: 100%; height: 100%; object-fit: cover;
+}
+
+.vc-remote__avatar-area {
+  display: flex; flex-direction: column; align-items: center; gap: 16px;
+  animation: vc-fadeIn 0.4s ease;
+}
+
+.vc-remote__avatar {
+  width: 100px; height: 100px; border-radius: 50%;
+  background: linear-gradient(135deg, #7c3aed, #4f46e5);
+  color: #fff; font-size: 2.4rem; font-weight: 700;
+  display: flex; align-items: center; justify-content: center;
+  box-shadow: 0 0 40px rgba(124, 58, 237, 0.35);
+}
+
+.vc-remote__name {
+  color: #fff; font-size: 1.4rem; font-weight: 600; margin: 0;
+}
+
+.vc-remote__status {
+  color: rgba(255, 255, 255, 0.7); font-size: 0.95rem; margin: 0;
+}
+
+.vc-pulse-ring {
+  width: 120px; height: 120px; border-radius: 50%;
+  border: 3px solid rgba(124, 58, 237, 0.5);
+  position: absolute; top: 50%; left: 50%;
+  transform: translate(-50%, calc(-50% - 30px));
+  animation: vc-pulse 1.5s ease-out infinite;
+}
+
+@keyframes vc-pulse {
+  0%   { transform: translate(-50%, calc(-50% - 30px)) scale(1); opacity: 0.6; }
+  100% { transform: translate(-50%, calc(-50% - 30px)) scale(1.8); opacity: 0; }
+}
+
+@keyframes vc-fadeIn {
+  from { opacity: 0; transform: translateY(12px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.vc-duration-badge {
+  position: absolute; top: 20px; left: 50%; transform: translateX(-50%);
+  background: rgba(0, 0, 0, 0.6); color: #fff;
+  padding: 6px 16px; border-radius: 20px;
+  font-size: 0.85rem; font-weight: 600; font-variant-numeric: tabular-nums;
+}
+
+/* ─── Local PiP ─── */
+.vc-local {
+  position: absolute; bottom: 100px; right: 24px;
+  width: 180px; height: 135px; border-radius: 14px;
+  overflow: hidden; border: 2px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+}
+.vc-local__video {
+  width: 100%; height: 100%; object-fit: cover;
+  transform: scaleX(-1);
+}
+
+/* ─── Controls ─── */
+.vc-controls {
+  position: absolute; bottom: 0; left: 0; right: 0;
+  display: flex; align-items: center; justify-content: center; gap: 12px;
+  padding: 24px; background: linear-gradient(transparent, rgba(0,0,0,0.7));
+}
+
+.vc-ctrl {
+  display: flex; align-items: center; justify-content: center; gap: 6px;
+  width: 52px; height: 52px; border-radius: 50%;
+  border: none; cursor: pointer;
+  background: rgba(255, 255, 255, 0.15);
+  color: #fff; font-size: 0.8rem; font-weight: 500;
+  backdrop-filter: blur(4px);
+  transition: all 0.2s;
+}
+.vc-ctrl:hover { background: rgba(255, 255, 255, 0.25); transform: scale(1.08); }
+
+.vc-ctrl--accept {
+  background: #10b981; width: auto; border-radius: 26px; padding: 0 24px;
+}
+.vc-ctrl--accept:hover { background: #059669; }
+
+.vc-ctrl--end {
+  background: #ef4444; width: auto; border-radius: 26px; padding: 0 24px;
+}
+.vc-ctrl--end:hover { background: #dc2626; }
+
+.vc-ctrl--off { background: rgba(239, 68, 68, 0.3); }
+.vc-ctrl--off:hover { background: rgba(239, 68, 68, 0.45); }
+
+@media (max-width: 640px) {
+  .vc-local { width: 120px; height: 90px; bottom: 90px; right: 12px; }
+  .vc-controls { gap: 8px; padding: 16px; }
+  .vc-ctrl { width: 46px; height: 46px; }
+  .vc-remote__avatar { width: 80px; height: 80px; font-size: 2rem; }
+}

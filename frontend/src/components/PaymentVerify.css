@@ -1,0 +1,94 @@
+.pv-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f8fafc;
+  padding: 20px;
+}
+
+.pv-card {
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.08);
+  padding: 48px 40px;
+  max-width: 440px;
+  width: 100%;
+  text-align: center;
+}
+
+.pv-icon {
+  margin-bottom: 20px;
+}
+
+.pv-icon--loading {
+  color: #6366f1;
+  animation: pv-spin 1.2s linear infinite;
+}
+
+.pv-icon--success { color: #10b981; }
+.pv-icon--error { color: #ef4444; }
+.pv-icon--cancelled { color: #f59e0b; }
+
+@keyframes pv-spin {
+  to { transform: rotate(360deg); }
+}
+
+.pv-title {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #1e293b;
+  margin: 0 0 8px;
+}
+
+.pv-message {
+  color: #64748b;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  margin: 0 0 28px;
+}
+
+.pv-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.pv-btn {
+  padding: 12px 24px;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  transition: all 0.2s;
+}
+
+.pv-btn--retry {
+  background: #f59e0b;
+  color: #fff;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  justify-content: center;
+}
+.pv-btn--retry:hover:not(:disabled) { background: #d97706; }
+.pv-btn--retry:disabled { opacity: 0.7; cursor: not-allowed; }
+
+.pv-spin { animation: pv-spin 1s linear infinite; }
+
+.pv-btn--primary {
+  background: #5b21b6;
+  color: #fff;
+}
+.pv-btn--primary:hover { background: #4c1d95; }
+
+.pv-btn--secondary {
+  background: #f1f5f9;
+  color: #475569;
+}
+.pv-btn--secondary:hover { background: #e2e8f0; }
+
+@media (max-width: 480px) {
+  .pv-card { padding: 32px 24px; }
+}

@@ -1,0 +1,1 @@
+{"sessionId": "592b01", "runId": "pre-fix-verify", "hypothesisId": "H1", "location": "accounts/views.py", "message": "accounts.views module imported", "data": {"has_generics": true, "has_permissions": true, "has_status": true}, "timestamp": 1774541217164}

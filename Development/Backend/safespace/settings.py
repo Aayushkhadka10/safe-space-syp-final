@@ -87,12 +87,22 @@ SIMPLE_JWT = {
 
 CORS_ALLOWED_ORIGINS = config(
     'CORS_ALLOWED_ORIGINS', 
-    default='http://localhost:3000,http://127.0.0.1:3000'
+    default='http://localhost:3000,http://127.0.0.1:3000,http://localhost:5173,http://127.0.0.1:5173'
 ).split(',')
+
+CORS_ALLOW_ALL_ORIGINS = DEBUG
 
 LANGUAGE_CODE = 'en-us'
 TIME_ZONE = 'UTC'
 USE_TZ = True
 
 STATIC_URL = 'static/'
+MEDIA_URL = '/media/'
+MEDIA_ROOT = BASE_DIR / 'media'
 DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
+
+# Khalti Payment Gateway (use test keys with https://dev.khalti.com/api/v2)
+KHALTI_SECRET_KEY = (config('KHALTI_SECRET_KEY', default='') or '').strip()
+KHALTI_PUBLIC_KEY = (config('KHALTI_PUBLIC_KEY', default='') or '').strip()
+KHALTI_API_URL = (config('KHALTI_API_URL', default='https://dev.khalti.com/api/v2') or '').strip().rstrip('/')
+FRONTEND_URL = (config('FRONTEND_URL', default='http://localhost:5173') or '').strip().rstrip('/')
